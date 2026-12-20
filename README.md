@@ -12,6 +12,7 @@ and a computer + monitor
 install the super duper repo from the githubs download button
 
 then run this on the main folder
+
 ```cargo build --release```
 
 thats it
@@ -22,10 +23,15 @@ a very professional readme right
 
 ## usage
 
+
 ```termiplayer "video.mp4"```
+
 doesnt work?
+
 ```termiplayer.exe "video.mp4"```
+
 ```.\termiplayer.exe "video.mp4```
+
 ```.\termiplayer "video.mp4```
 
 one of them HAS to work if you are on the folder where you put termiplayer.exe to
