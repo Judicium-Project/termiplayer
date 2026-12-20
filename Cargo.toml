@@ -1,0 +1,13 @@
+[package]
+name = "termiplayer"
+version = "0.1.0"
+edition = "2024"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+
+[dependencies]
+crossterm = "0.29"
+rodio = { version = "0.20.1", features = ["symphonia-all"] }
